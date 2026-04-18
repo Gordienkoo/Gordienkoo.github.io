@@ -1,0 +1,26 @@
+.team-selector {
+  display: flex;
+  gap: 20px;
+  padding: 10px 0;
+  border-bottom: 3px solid var(--color-secondary-light);
+  border-top: 3px solid var(--color-secondary-light);
+  flex-wrap: wrap;
+}
+
+.team-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: var(--color-primary-light);
+  cursor: pointer;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.team-btn:hover,
+.team-btn.active {
+  color: var(--color-primary-darkest);
+}

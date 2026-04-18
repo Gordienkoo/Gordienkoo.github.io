@@ -1,0 +1,98 @@
+/* src/components/MobileMenu.css */
+
+.mobile-menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  opacity: 1;
+  transition: opacity 0.4s ease;
+}
+
+.mobile-menu-content {
+  width: 100%;
+  max-width: 400px;
+  /* background: #252525; */
+  padding: 40px 20px;
+  position: relative;
+}
+
+.menu-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 36px;
+  color: #fff;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.menu-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.menu-item {
+  font-family: 'AA Statica', sans-serif;
+  font-weight: 900;
+  font-size: 28px;
+  color: #EC6091; /* ваш цвет EC6091 — ярко-розовый */
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: -1px;
+  transition: color 0.3s;
+}
+
+.menu-item:hover {
+  color: #DA2864; /* более тёмный розовый */
+}
+
+/* Анимация бургера */
+.hamburger {
+  width: 40px;
+  height: 40px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  z-index: 100;
+}
+
+.hamburger-line {
+  width: 24px;
+  height: 2px;
+  background: #252525;
+  border-radius: 2px;
+  transition: all 0.4s ease;
+}
+
+/* Анимация при открытом меню */
+.hamburger.active .hamburger-line:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.hamburger.active .hamburger-line:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+.hamburger.active .hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+
+/* Для десктопа — скрываем бургер */
+@media (min-width: 768px) {
+  .hamburger {
+    display: none;
+  }
+}
