@@ -1,0 +1,64 @@
+:root {
+  /* Основные цвета */
+  --color-primary-darkest: #DA2864;   /* насыщенный розовый */
+  --color-primary-dark: #EC6091;      /* основной акцент */
+  --color-primary-light: #F5A5BE;     /* светлый розовый */
+  --color-secondary-light: #99E3E4;   /* бирюза */
+  --color-secondary-dark: #16A5A3;    /* темная бирюза */
+  --color-text: #252525;              /* почти черный */
+  --color-white: #ffffff;
+  --color-bg: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'AA Statica', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--color-white);
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+@font-face {
+    font-family: 'AA Stetica';
+    src: url('/fonts/AAStelica-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'AA Stetica';
+    src: url('/fonts/AAStetica-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'AA Stetica';
+    src: url('/fonts/AAStetica-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'AA Stetica';
+    src: url('/fonts/AAStetica-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'AA Stetica';
+    src: url('/fonts/AAStetica-Bold.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}

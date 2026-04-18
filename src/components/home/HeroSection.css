@@ -1,0 +1,28 @@
+.hero-section {
+  background: #e5e5e5;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-family: 'AA Statica', sans-serif;
+  font-weight: 900;
+  font-size: 120px;
+  color: #252525;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  font-family: 'AA Statica', sans-serif;
+  font-weight: 700;
+  font-size: 80px;
+  color: var(--color-primary-dark);
+  text-transform: uppercase;
+  letter-spacing: -2px;
+}

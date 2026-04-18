@@ -1,0 +1,54 @@
+.calendar-section {
+  padding: 60px 20px;
+  background: white;
+}
+
+.section-title {
+  font-family: 'AA Statica', sans-serif;
+  font-weight: 900;
+  font-size: 36px;
+  color: var(--color-text);
+  text-transform: uppercase;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.match-card {
+  background: #f8f8f8;
+  border-radius: 8px;
+  padding: 24px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.match-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+}
+
+.match-date {
+  font-size: 18px;
+  color: var(--color-primary-darkest);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.match-vs {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--color-text);
+  margin-bottom: 12px;
+}
+
+.match-place {
+  font-size: 16px;
+  color: #666;
+}
